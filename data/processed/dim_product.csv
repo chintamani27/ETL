@@ -1,0 +1,7 @@
+product_key,product_id,product_name,category,price
+1,P101,Laptop,Electronics,60000
+2,P102,Wireless Mouse,Electronics,1200
+3,P103,Office Chair,Furniture,8500
+4,P104,Keyboard,Electronics,2500
+5,P105,Desk,Furniture,12000
+6,P106,Monitor,Electronics,18000

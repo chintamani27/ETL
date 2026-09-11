@@ -1,0 +1,9 @@
+customer_key,customer_id,customer_name,email,city,state
+1,C101,Rahul Sharma,rahul@gmail.com,Pune,Maharashtra
+2,C102,Priya Patil,priya@gmail.com,Mumbai,Maharashtra
+3,C103,Amit Kumar,amit@gmail.com,Hyderabad,Telangana
+4,C104,Neha Singh,,Pune,Maharashtra
+5,C105,Rohan Shah,rohan@gmail.com,Mumbai,Maharashtra
+6,C106,Sneha Rao,sneha@gmail.com,Bangalore,Karnataka
+7,C107,Arjun Mehta,arjun@gmail.com,Ahmedabad,Gujarat
+8,C108,Pooja Verma,pooja@gmail.com,Pune,Maharashtra

@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,quantity,order_date,order_status,rejection_reason
+O1011,C999,P101,1,2026-07-07,Completed,Invalid customer_id; 
+O1012,C101,P999,2,2026-07-07,Completed,Invalid product_id; 
+O1013,C102,P102,-2,2026-07-08,Completed,Invalid quantity; 
