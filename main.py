@@ -259,26 +259,6 @@ def main():
         "data/processed/fact_sales.csv"
     )
 
-    load_to_warehouse(
-        dim_customer,
-        "dim_customer"
-    )
-
-    load_to_warehouse(
-        dim_product,
-        "dim_product"
-    )
-
-    load_to_warehouse(
-        dim_date,
-        "dim_date"
-    )
-
-    load_to_warehouse(
-        fact_sales,
-        "fact_sales"
-    )
-
     clear_warehouse_tables()
 
     load_to_warehouse(

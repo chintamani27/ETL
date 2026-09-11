@@ -36,8 +36,6 @@ def clean_customers(df):
 
     return df
 
-import pandas as pd
-
 
 def clean_products(df):
 
